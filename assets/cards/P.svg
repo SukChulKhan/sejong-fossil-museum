@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" role="img" aria-labelledby="titleP">
+  <title id="titleP">분류 기호 P, 고생대</title>
+  <rect width="680" height="420" rx="10" fill="#111"/>
+  <rect x="8" y="8" width="664" height="404" fill="#f7f1e8"/>
+  <rect x="8" y="8" width="168" height="92" fill="#d1262c"/>
+  <text x="92" y="62" text-anchor="middle" fill="#fff" font-family="Malgun Gothic, sans-serif" font-size="28" font-weight="700">분류 기호</text>
+  <text x="424" y="72" text-anchor="middle" fill="#1c1915" font-family="Georgia, serif" font-size="58" font-weight="700">P</text>
+  <rect x="8" y="100" width="168" height="108" fill="#1e8a34"/>
+  <text x="92" y="146" text-anchor="middle" fill="#fff" font-family="Malgun Gothic, sans-serif" font-size="26" font-weight="700">대(Era)</text>
+  <text x="424" y="142" text-anchor="middle" fill="#1c1915" font-family="Malgun Gothic, sans-serif" font-size="30" font-weight="700">고생대</text>
+  <text x="424" y="180" text-anchor="middle" fill="#3d342c" font-family="Georgia, Malgun Gothic, serif" font-size="22">Paleozoic Era</text>
+  <rect x="8" y="208" width="168" height="204" fill="#c6a21a"/>
+  <text x="92" y="300" text-anchor="middle" fill="#1c1915" font-family="Malgun Gothic, sans-serif" font-size="26" font-weight="700">기</text>
+  <text x="92" y="332" text-anchor="middle" fill="#1c1915" font-family="Georgia, sans-serif" font-size="18">(Period)</text>
+  <g font-family="Malgun Gothic, sans-serif" font-size="16" fill="#1c1915">
+    <line x1="176" y1="242" x2="672" y2="242" stroke="#111" stroke-width="2"/>
+    <text x="424" y="232" text-anchor="middle">Permian (페름기)</text>
+    <line x1="176" y1="276" x2="672" y2="276" stroke="#111" stroke-width="2"/>
+    <text x="424" y="266" text-anchor="middle">Carboniferous (석탄기)</text>
+    <line x1="176" y1="310" x2="672" y2="310" stroke="#111" stroke-width="2"/>
+    <text x="424" y="300" text-anchor="middle">Devonian (데본기)</text>
+    <line x1="176" y1="344" x2="672" y2="344" stroke="#111" stroke-width="2"/>
+    <text x="424" y="334" text-anchor="middle">Silurian (실루리아기)</text>
+    <line x1="176" y1="378" x2="672" y2="378" stroke="#111" stroke-width="2"/>
+    <text x="424" y="368" text-anchor="middle">Ordovician (오르도비스기)</text>
+    <text x="424" y="402" text-anchor="middle">Cambrian (캄브리아기)</text>
+  </g>
+  <path d="M176 8v404M8 100h664M8 208h664" fill="none" stroke="#111" stroke-width="3"/>
+</svg>

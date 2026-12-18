@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" role="img" aria-labelledby="titleC">
+  <title id="titleC">분류 기호 C, 신생대</title>
+  <rect width="680" height="420" rx="10" fill="#111"/>
+  <rect x="8" y="8" width="664" height="404" fill="#e7f0fa"/>
+  <rect x="8" y="8" width="168" height="92" fill="#d1262c"/>
+  <text x="92" y="62" text-anchor="middle" fill="#fff" font-family="Malgun Gothic, sans-serif" font-size="28" font-weight="700">분류 기호</text>
+  <text x="424" y="72" text-anchor="middle" fill="#1c1915" font-family="Georgia, serif" font-size="58" font-weight="700">C</text>
+  <rect x="8" y="100" width="168" height="108" fill="#1e8a34"/>
+  <text x="92" y="146" text-anchor="middle" fill="#fff" font-family="Malgun Gothic, sans-serif" font-size="26" font-weight="700">대(Era)</text>
+  <text x="424" y="142" text-anchor="middle" fill="#1c1915" font-family="Malgun Gothic, sans-serif" font-size="30" font-weight="700">신생대</text>
+  <text x="424" y="180" text-anchor="middle" fill="#3d342c" font-family="Georgia, Malgun Gothic, serif" font-size="22">Cenozoic Era</text>
+  <rect x="8" y="208" width="168" height="204" fill="#c6a21a"/>
+  <text x="92" y="300" text-anchor="middle" fill="#1c1915" font-family="Malgun Gothic, sans-serif" font-size="26" font-weight="700">기</text>
+  <text x="92" y="332" text-anchor="middle" fill="#1c1915" font-family="Georgia, sans-serif" font-size="18">(Period)</text>
+  <g font-family="Malgun Gothic, sans-serif" fill="#1c1915">
+    <line x1="176" y1="276" x2="672" y2="276" stroke="#111" stroke-width="2"/>
+    <text x="424" y="236" text-anchor="middle" font-size="18" font-weight="700">Quaternary (제4기)</text>
+    <text x="424" y="260" text-anchor="middle" font-size="15">Holocene (홀로세) · Pleistocene (플라이스토세)</text>
+    <line x1="176" y1="344" x2="672" y2="344" stroke="#111" stroke-width="2"/>
+    <text x="424" y="304" text-anchor="middle" font-size="18" font-weight="700">Neogene (신진기)</text>
+    <text x="424" y="328" text-anchor="middle" font-size="15">Pliocene (플라이오세) · Miocene (마이오세)</text>
+    <text x="424" y="372" text-anchor="middle" font-size="18" font-weight="700">Paleogene (고진기)</text>
+    <text x="424" y="396" text-anchor="middle" font-size="15">Oligocene (올리고세) · Eocene (에오세) · Paleocene (팔레오세)</text>
+  </g>
+  <path d="M176 8v404M8 100h664M8 208h664" fill="none" stroke="#111" stroke-width="3"/>
+</svg>
