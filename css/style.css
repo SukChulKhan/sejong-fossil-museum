@@ -339,6 +339,9 @@ body.gallery-open main { z-index: 30; }
   padding-top: 22px;
   align-items: start;
 }
+.detail .plate {
+  scroll-margin-top: 12px;
+}
 .plate.photo {
   margin: 0;
   display: flex;
