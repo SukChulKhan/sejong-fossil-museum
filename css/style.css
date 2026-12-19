@@ -388,6 +388,10 @@ body.gallery-open main { z-index: 30; }
   gap: 14px;
   margin-top: 16px;
 }
+.essay-figures:has(figure:only-child) {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 520px;
+}
 .essay-figures figure {
   margin: 0;
   background: #faf7f1;
