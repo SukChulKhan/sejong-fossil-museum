@@ -131,6 +131,17 @@
     </figure>`;
   }
 
+  function featureFiguresHtml(item) {
+    const figures = item.figures || [];
+    if (!figures.length) return "";
+    return `<div class="essay-figures">${figures.map((figure) => `
+      <figure>
+        <img src="${escapeHtml(figure.src)}" alt="${escapeHtml(figure.alt)}">
+        ${figure.caption ? `<figcaption>${escapeHtml(figure.caption)}</figcaption>` : ""}
+      </figure>`).join("")}
+    </div>`;
+  }
+
   function renderCategory(state) {
     const cat = byCat[state.cat];
     if (filterCat !== cat.id) {
@@ -181,6 +192,7 @@
             <div class="essay">
               <h4>표본의 특징</h4>
               <p>${escapeHtml(current.feature)}</p>
+              ${featureFiguresHtml(current)}
             </div>
             <div class="pager">
               <button type="button" data-href="${prev ? "#/fossil/" + prev.id : ""}" ${prev ? "" : "disabled"}>이전 화석</button>
