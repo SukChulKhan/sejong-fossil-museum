@@ -75,7 +75,10 @@ window.MUSEUM = {
     f("M03", "벨렘나이트", "Passaloteuthis bisulcata", "Early Jurassic", "독일 (홀츠마덴 등)", "총알처럼 단단한 속껍데기를 가진 멸종 두족류입니다. 닥틸리오케라스보다 앞서 나타났고, 쥐라기 전기의 같은 바다에서 함께 살았습니다."),
     f("M04", "암모나이트", "Dactylioceras sp.", "Early Jurassic", "독일 (홀츠마덴 등)", "검은 혈암 위에 여러 나선형 껍데기가 모인 암모나이트입니다. 방사상 늑골과 봉합선이 은백색 결정으로 바뀌어 남아 있습니다."),
     f("M05", "공룡뼈", "Dinosauria indet.", "Jurassic", "미국 유타 (Utah)", "미국 유타주 쥐라기 지층에서 나온 공룡의 뼈 화석입니다. 구멍 많은 뼈 조직과 광물이 스며든 석화 과정이 보입니다."),
-    f("M06", "암모나이트", "Parkinsonia sp.", "Middle Jurassic", "모로코", "중생대 테티스해의 암모나이트를 잘라 연마한 표본입니다. 고사리 잎처럼 복잡한 암모나이트형 봉합선이 드러납니다. 암모나이트의 봉합선은 시대가 흐를수록 단순한 곡선에서 복잡한 고사리 잎 모양으로 진화했으며, 이는 과거의 통설과 달리 깊은 심해 잠수보다는 얕은 바다에서의 정밀한 부력 조절과 수압 분산을 위한 구조였음이 최신 연구를 통해 밝혀졌습니다."),
+    f("M06", "암모나이트", "Parkinsonia sp.", "Middle Jurassic", "모로코", "중생대 테티스해의 암모나이트를 잘라 연마한 표본입니다. 고사리 잎처럼 복잡한 암모나이트형 봉합선이 드러납니다. 암모나이트의 봉합선은 시대가 흐를수록 단순한 곡선에서 복잡한 고사리 잎 모양으로 진화했으며, 이는 과거의 통설과 달리 깊은 심해 잠수보다는 얕은 바다에서의 정밀한 부력 조절과 수압 분산을 위한 구조였음이 최신 연구를 통해 밝혀졌습니다. 암모노이드류의 진화 순서는 고니아타이트(데본기~페름기), 세라타이트(페름기 후기~트라이아스기), 암모나이트(쥐라기~백악기)이다.", [
+      { src: "assets/figures/ammonite-reconstruction.webp", alt: "살아 있는 암모나이트 복원도", caption: "살아 있는 암모나이트 복원도" },
+      { src: "assets/figures/suture-types.webp", alt: "고니아타이트, 세라타이트, 암모나이트 봉합선 그림", caption: "고니아타이트 · 세라타이트 · 암모나이트 봉합선" }
+    ]),
     f("M07", "새우화석", "Antrimpos speciosus", "Late Jurassic", "독일 (졸른호펜)", "독일 졸른호펜 석회암에서 나온 새우입니다. 얇은 키틴질 껍질, 더듬이, 다리가 거의 원래 모습으로 남아 있습니다."),
     f("M08", "거미불가사리", "Ophiuroidea", "Late Jurassic", "독일 (졸른호펜)", "졸른호펜 석회암의 극피동물입니다. 둥근 몸통과 다섯 개의 가늘고 마디진 팔이 온전히 화석이 되었습니다."),
     f("M09", "잠자리", "Tharsophlebia sp.", "Late Jurassic", "독일 (졸른호펜)", "졸른호펜 석회암의 잠자리입니다. 얇은 날개맥과 머리, 가슴, 배 마디가 평평한 암석 면에 찍혀 있습니다."),
@@ -114,6 +117,6 @@ window.MUSEUM = {
   ]
 };
 
-function f(id, name, en, period, locality, feature) {
-  return { id: id, cat: id.charAt(0), name: name, en: en, period: period, locality: locality, feature: feature };
+function f(id, name, en, period, locality, feature, figures) {
+  return { id: id, cat: id.charAt(0), name: name, en: en, period: period, locality: locality, feature: feature, figures: figures || [] };
 }
