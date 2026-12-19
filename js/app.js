@@ -313,7 +313,7 @@
     if (!href) return;
     event.preventDefault();
     setGallery(false);
-    scrollImageToTopOnRender = Boolean(target.closest(".pager"));
+    scrollImageToTopOnRender = Boolean(target.closest(".pager") || target.closest(".fossil-tabs"));
     go(href);
   });
 
