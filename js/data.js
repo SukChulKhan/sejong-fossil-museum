@@ -97,7 +97,9 @@ window.MUSEUM = {
     f("M20", "따개비", "Barnacle (Cirripedia / Balanomorpha)", "Cretaceous", "미국 플로리다", "바위나 다른 껍데기에 붙어 무리 지어 살던 만각류입니다. 원뿔형 석회질 각판이 모여 있습니다."),
     f("M21", "해파리", "Cnidian", "Cretaceous", "호주", "뼈가 없는 해파리가 바다 바닥에 눌려 남긴 원반형 인상 화석입니다. 부드러운 몸이 화석으로 남은 드문 표본입니다."),
     f("M22", "모사사우루스 이빨", "Mosasaurus teeth (Mosasauridae)", "Late Cretaceous", "모로코", "백악기 말 바다를 지배한 대형 해양 파충류 모사사우루스의 이빨입니다. 원뿔형 이빨과 에나멜이 남아 있습니다."),
-    f("M23", "모사사우루스", "Mosasaurus sp. (Mosasauridae)", "Late Cretaceous", "모로코", "모사사우루스의 머리뼈와 턱, 날카로운 원뿔형 이빨이 퇴적암 속에 박힌 골격 화석입니다."),
+    f("M23", "모사사우루스", "Mosasaurus sp. (Mosasauridae)", "Late Cretaceous", "모로코", "모사사우루스의 머리뼈와 턱, 날카로운 원뿔형 이빨이 퇴적암 속에 박힌 골격 화석입니다. 모사사우루스(Mosasaurus)의 번성 시기는 중생대 백악기 후기(약 8,270만 년 전 ~ 6,600만 년 전)입니다. Maastricht Natural History Museum에 전시된 모사사우루스 화석 사진은 다음과 같다.", [
+      { src: "assets/figures/mosasaurus-maastricht.jpg", alt: "Maastricht Natural History Museum에 전시된 모사사우루스 골격 화석", caption: "Maastricht Natural History Museum에 전시된 모사사우루스 화석" }
+    ]),
 
     f("C01", "곤충", "Hemiptera / Coleoptera", "Paleogene Eocene", "미국 유타 (그린리버 층)", "미국 유타주 에오세 그린리버 층의 호수 셰일에 남은 육상 곤충입니다. 외골격과 다리 마디가 갈색 인상으로 보입니다."),
     f("C02", "곤충 + 나뭇잎", "Plant & Insect fossil", "Paleogene Eocene", "미국 유타 (그린리버 층)", "잎맥과 작은 곤충이 한 면에 함께 남은 화석입니다. 따뜻하고 습했던 호숫가 생태계를 보여 줍니다."),
