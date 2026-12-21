@@ -381,7 +381,8 @@ body.gallery-open main { z-index: 30; }
 .facts dt { color: var(--muted); font-size: 12px; }
 .facts dd { margin: 0; font-weight: 600; }
 .essay h4 { margin: 14px 0 4px; font-size: 14px; color: #8d5a32; }
-.essay p { margin: 0; }
+.essay p { margin: 0 0 12px; }
+.essay p:last-child { margin-bottom: 0; }
 .essay-figures {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

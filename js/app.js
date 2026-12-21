@@ -191,7 +191,7 @@
             </dl>
             <div class="essay">
               <h4>표본의 특징</h4>
-              <p>${escapeHtml(current.feature)}</p>
+              ${current.feature.split(/\n\n+/).map((para) => `<p>${escapeHtml(para)}</p>`).join("")}
               ${featureFiguresHtml(current)}
             </div>
             <div class="pager">
