@@ -62,6 +62,10 @@
     return "assets/gallery/" + String(index + 1).padStart(2, "0") + ".jpg";
   });
 
+  const oldHallPhotos = [1, 2, 3, 4].map((index) => {
+    return "assets/old-hall/" + String(index).padStart(2, "0") + ".jpg";
+  });
+
   function renderHome() {
     const cards = categories.map((cat) => {
       const count = fossilsOf(cat.id).length;
@@ -95,6 +99,9 @@
         <p>중생대는 “무서운 도마뱀”이라는 뜻을 가진 “공룡”의 전성시대로, 본 전시관에는 공룡의 흔적화석인 “공룡똥” 화석이 전시되어 있습니다.</p>
         <p>신생대는 포유류와 속씨식물의 전성시대로, 본 전시관에는 다양한 해양 생물도 전시되어 있습니다. 화석은 생명의 진화와 지구의 역사를 밝혀내는 데 이용되며, 원유, 규조토, 석회암은 에너지, 석유화학공업, 건축자재 등에 이용되고 있습니다.</p>
       </section>
+      <button type="button" class="old-hall" data-open-gallery="old" aria-label="2026년 8월 27일의 전시관. 누르면 당시 전시 사진이 흐릅니다.">
+        <img src="assets/cards/old-hall.png" alt="2026년 8월 27일의 전시관">
+      </button>
       <div class="panorama" hidden>
         <div class="panorama-bar">
           <strong>전시관의 사진</strong>
@@ -107,9 +114,19 @@
     `;
   }
 
-  function setGallery(open) {
+  function setGallery(open, kind) {
     const panorama = document.querySelector(".panorama");
     if (!panorama) return;
+    if (open) {
+      const old = kind === "old";
+      const photos = old ? oldHallPhotos : galleryPhotos;
+      const label = old ? "구 전시관 사진" : "전시관 사진";
+      panorama.querySelector("strong").textContent = old ? "2026년 8월 27일의 전시관" : "전시관의 사진";
+      const strip = photos.map((src, index) => `<img src="${src}" alt="${label} ${index + 1}">`).join("");
+      const track = panorama.querySelector(".panorama-track");
+      track.innerHTML = strip + strip;
+      track.style.animationDuration = old ? "48s" : "90s";
+    }
     panorama.hidden = !open;
     document.body.classList.toggle("gallery-open", open);
   }
@@ -296,8 +313,9 @@
   }
 
   document.addEventListener("click", (event) => {
-    if (event.target.closest("[data-open-gallery]")) {
-      setGallery(true);
+    const opener = event.target.closest("[data-open-gallery]");
+    if (opener) {
+      setGallery(true, opener.getAttribute("data-open-gallery"));
       return;
     }
     if (event.target.closest("[data-close-gallery]")) {
