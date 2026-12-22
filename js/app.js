@@ -62,6 +62,8 @@
     return "assets/gallery/" + String(index + 1).padStart(2, "0") + ".jpg";
   });
 
+  const panoramaPhotos = ["assets/gallery/welcome.jpg"].concat(galleryPhotos);
+
   const oldHallPhotos = [1, 2, 3, 4].map((index) => {
     return "assets/old-hall/" + String(index).padStart(2, "0") + ".jpg";
   });
@@ -76,7 +78,7 @@
     const tileCount = Math.ceil(galleryPhotos.length / 6) * 6;
     const tiles = Array.from({ length: tileCount }, (_, index) => galleryPhotos[index % galleryPhotos.length]);
     const mosaic = tiles.map((src) => `<img src="${src}" alt="">`).join("");
-    const strip = galleryPhotos.map((src, index) => `<img src="${src}" alt="전시관 사진 ${index + 1}">`).join("");
+    const strip = panoramaPhotos.map((src, index) => `<img src="${src}" alt="${index === 0 ? "세종과학고 화석관에 오신 것을 환영합니다" : "전시관 사진 " + index}">`).join("");
 
     view.innerHTML = `
       <div class="case-bg" aria-hidden="true">${mosaic}</div>
@@ -119,7 +121,7 @@
     if (!panorama) return;
     if (open) {
       const old = kind === "old";
-      const photos = old ? oldHallPhotos : galleryPhotos;
+      const photos = old ? oldHallPhotos : panoramaPhotos;
       const label = old ? "구 전시관 사진" : "전시관 사진";
       panorama.querySelector("strong").textContent = old ? "2026년 8월 27일의 전시관" : "전시관의 사진";
       const strip = photos.map((src, index) => `<img src="${src}" alt="${label} ${index + 1}">`).join("");
